@@ -1,7 +1,7 @@
 Welcome to the libipodimport wiki!
 
 To use the Command Line Interface feature of libipodimport
-Open up the Bash Terminal (a tweak you can download in Cydia)
+Open up the Terminal (a tweak you can download in Cydia)
 Make sure you also installed libipodimport, also available on Cydia
 Then test if it works by typing `addtoipod` in the terminal (no matter what location)
 It should show you a usage prompt.
